@@ -20,3 +20,22 @@
 .language option{background:#102438;color:#fff}
 @media(max-width:540px){.language{min-width:90px;max-width:108px;padding:8px 17px 8px 6px;font-size:11px;background-position:calc(100% - 6px) 50%}.navright{gap:0}.brand{gap:7px}.brandtext small{font-size:6px}.nav{gap:6px}}
 @media(max-width:370px){.brandtext{font-size:13px}.brandtext small{display:none}.monogram{width:44px;height:44px}.language{width:94px}.menu{padding:5px 8px}}
+
+/* Original CEO visual, shown in full on the homepage. */
+.leadership{padding:64px 0;background:#071423}
+.leadership .wrap{max-width:1120px}
+.leadership img{display:block;width:100%;height:auto;object-fit:contain;box-shadow:0 20px 60px #0005}
+.direct-contacts{padding-top:25px;margin-top:30px;border-top:1px solid var(--line)}
+.direct-contacts h3{margin-bottom:18px}
+.contact-person{font-weight:700;font-size:19px;margin-bottom:20px}
+.contact-person span{margin-left:7px;color:#8b692c;font-weight:600;font-size:14px}
+.direct-contacts dl{margin:0}
+.direct-contacts dl>div{border-top:1px solid var(--line);padding:16px 0}
+.direct-contacts dt{color:var(--muted);font-size:14px;margin-bottom:3px}
+.direct-contacts dd{margin:0;font-size:17px;font-weight:600;overflow-wrap:anywhere}
+.direct-contacts a{color:#785824;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:540px){.leadership{padding:28px 0}.leadership .wrap{width:calc(100% - 24px)}}
+
+/* Hide the contact strip in the homepage artwork; keep the entire portrait and logo above it. */
+.leadership .wrap{aspect-ratio:1599 / 1065;overflow:hidden}
+.leadership img{width:100%;height:100%;object-fit:cover;object-position:center top;box-shadow:none}

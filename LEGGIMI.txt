@@ -1,8 +1,10 @@
 VIA ORIENTIS SRLS — SITO COMPLETO
+Aggiornamento: 31 dicembre 2026
 
 Per visualizzare il sito, estrarre tutti i file e aprire index.html.
 Per pubblicarlo su un hosting statico, caricare tutti i file mantenendo la struttura delle cartelle. Non occorre compilare il codice.
 
 Lingue: italiano, inglese, spagnolo e serbo (alfabeto latino).
 Le pagine sono gestite da app.js con navigazione interna.
-Il modulo contatti prepara un riepilogo locale e non invia email. Prima della pubblicazione al pubblico, configurare il recapito aziendale, il servizio di invio, i dati societari e completare l’informativa privacy.
+La Home include la nuova immagine della CEO. I recapiti sono riportati nella pagina Contatti.
+Il modulo prepara una richiesta che si può inviare tramite la propria applicazione di posta elettronica a viaorientissrls@gmail.com. Brevo non è ancora collegato. Prima della pubblicazione al pubblico, completare i dati societari e l’informativa privacy.
